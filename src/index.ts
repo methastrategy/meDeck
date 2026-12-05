@@ -13,7 +13,7 @@ export const APP_METADATA = {
   tagline: 'High-Impact Interactive Presentation Studio',
   category: 'CREATIVE',
   version: '1.0.0',
-  status: 'production',
+  status: 'preview',
   inspiredBy: 'Apple Keynote / Slidev',
   supportedExtensions: [".deck",".pptx",".pdf"],
   privacyInvariant: '100% In-Device RAM Privacy (Zero-Cloud Upload)'
@@ -27,17 +27,21 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
   const shell = new StudioShell({
     appId: 'medeck',
     appName: 'meDeck',
-    appTag: 'Keynote / Slide',
+    appTag: 'Preview',
+    showUpdateBtn: false,
+    autoSteamStartup: false,
     version: '1.0.0',
     documentTitle: 'meDeck Studio — High-Impact Interactive Presentation Studio',
     theme: 'luxury-dark',
     menu: [
     {
         "id": "file",
+        "disabled": true,
         "label": "File",
         "items": [
             {
                 "id": "present",
+                "disabled": true,
                 "label": "Start Presentation (F5)"
             }
         ]
@@ -49,26 +53,32 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         "tools": [
             {
                 "id": "add-slide",
+                "disabled": true,
                 "label": "+ New Slide"
             },
             {
                 "id": "layout",
+                "disabled": true,
                 "label": "Layout"
             },
             {
                 "id": "transition",
+                "disabled": true,
                 "label": "Transition"
             },
             {
                 "id": "play",
+                "disabled": true,
                 "label": "Present"
             },
             {
                 "id": "thai-font",
+                "disabled": true,
                 "label": "🇹🇭 Sarabun"
             },
             {
                 "id": "thai-num",
+                "disabled": true,
                 "label": "๑๒๓"
             }
         ]
@@ -83,7 +93,7 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         content: "<div style=\"padding: 10px; font-size: 11px; color: #f1f5f9;\">Slide 1: Title & Hero<br><br>Slide 2: Architecture</div>"
       },
       center: {
-        content: "<div style=\"display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: #07080d; color: #f1f5f9;\">16:9 Presentation Canvas Artboard</div>"
+        content: "<div style=\"display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: #07080d; color: #f1f5f9;\">Preview • 16:9 Presentation Canvas Artboard sample</div>"
       },
       right: {
         title: 'Slide Animations',
@@ -101,16 +111,6 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
         "content": "meDeck Ready · Slide 1 of 12"
     }
 ]
-    },
-    update: {
-      currentVersion: '1.0.0',
-      latestVersion: '1.0.0',
-      releaseDate: '2026-11-23',
-      changelog: [
-        'Initialized with centralized @mecraft/studio-shell standard',
-        '3-Pane professional desktop cockpit layout',
-        '100% In-Device RAM Privacy verification'
-      ]
     }
   });
 
