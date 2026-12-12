@@ -9,7 +9,7 @@
   <p>
     [![Status](https://img.shields.io/badge/Status-Preview%20Shell%20v1.0.0-f59e0b?style=for-the-badge)](https://mecrafts.vercel.app/medeck/)
     <a href="https://mecrafts.vercel.app/medeck/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
-    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Monorepo-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Monorepo" /></a>
+    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge" alt="MIT License" /></a>
   </p>
 </div>
@@ -37,24 +37,24 @@ Apple Keynote-grade presentation canvas, DrawingML vector shapes, text warps, PP
 
 - **Supported Formats:** `PPTX` · `KEY` · `PDF` · `HTML5` · `PNG`
 - **Privacy Standard:** 100% In-Device RAM Execution — zero cloud uploads, zero telemetry.
-- **Repository Mirror:** [`methastrategy/meDeck`](https://github.com/methastrategy/meDeck) (synced from [`methastrategy/meCraft`](https://github.com/methastrategy/meCraft/tree/main/apps/medeck))
+- **Source repository:** [meDeck](https://github.com/methastrategy/meDeck).
 
 ---
 
 ## 🛠️ Build & Development
 
-This studio shares workspace packages (`@mecraft/core-bridge`, `@mecraft/ui-tokens`, `@mecraft/studio-shell`) from the main **meCraft** monorepo. To install dependencies and run locally, clone the monorepo:
+This repository includes the shared workspace packages. Install dependencies from the repository root:
 
 ```bash
-git clone https://github.com/methastrategy/meCraft.git
-cd meCraft
+git clone https://github.com/methastrategy/meDeck.git
+cd meDeck
 npm install
 
 # Run Web Dev Server
-npm run dev --workspace=@mecraft/medeck
+npm run dev
 
 # Typecheck
-npm run typecheck --workspace=@mecraft/medeck
+npm run typecheck
 ```
 
 ---
