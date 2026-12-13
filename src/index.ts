@@ -1,7 +1,7 @@
 /**
  * @file meDeck (medeck)
  * meDeck Studio — High-Impact Interactive Presentation Studio
- * Part of meApp Creative & Document Suite
+ * Part of meApps Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
